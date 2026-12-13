@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backtest Press: plain-English trading books by Owen Tate</title>
+<meta name="description" content="Backtest Press publishes Owen Tate's plain-English books about trading: what really happens when you test strategies, prop-firm challenges and famous market sayings against real prices.">
+<meta property="og:title" content="Backtest Press">
+<meta property="og:description" content="Plain-English trading books by Owen Tate. Tested honestly, against real prices.">
+<meta property="og:image" content="covers/everyone-knows-that.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#8a6038;--ink:#1e2128;--paper:#f6f0e4;--red:#c42026;--green:#2a9628;--muted:#5d5547}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.cond{font-family:"Barlow Condensed","DIN Condensed","Arial Narrow",sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.05;margin:0}
+header{background:linear-gradient(rgba(40,26,14,.35),rgba(40,26,14,.55)),url(covers/desk.jpg) center 30%/cover var(--wood);color:#fff;padding:22px 20px 70px}
+nav{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+nav .brand{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:24px;letter-spacing:.04em;text-decoration:none}
+nav .links a{margin-left:18px;text-decoration:none;font-size:15px;opacity:.9}
+.hero{max-width:1180px;margin:70px auto 0}
+.hero h1{font-size:clamp(44px,8vw,88px);max-width:12ch}
+.hero p{font-size:clamp(18px,2.2vw,22px);max-width:36em;margin:18px 0 0}
+.stamp{display:inline-block;margin-top:26px;border:4px double var(--red);color:#fff;background:rgba(196,32,38,.85);padding:6px 16px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:20px;letter-spacing:.08em;transform:rotate(-3deg)}
+main{max-width:1180px;margin:0 auto;padding:0 20px}
+.books{display:grid;gap:56px;margin:-40px 0 70px}
+.book{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:36px;background:#fff;border-radius:6px;padding:28px;box-shadow:0 10px 30px rgba(50,30,10,.14)}
+.book img{width:100%;height:auto;display:block;border-radius:3px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.num{color:var(--green);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em}
+.book h2{font-size:clamp(32px,4.5vw,48px);margin:4px 0 6px}
+.sub{color:var(--muted);font-style:italic;margin:0 0 14px}
+.book ul{padding-left:1.1em;margin:10px 0}
+.book li{margin:4px 0}
+.buy{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.buy a{display:inline-block;padding:11px 20px;border-radius:4px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:19px;letter-spacing:.04em;text-decoration:none;min-height:44px}
+.buy .amz{background:var(--ink);color:#fff}
+.buy .all{border:2px solid var(--ink)}
+.buy .soon{background:#e9e2d2;color:var(--muted);cursor:default}
+.note{font-size:14px;color:var(--muted)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;padding:50px 0 60px;border-top:3px solid var(--ink)}
+.about h2{font-size:38px;margin-bottom:10px}
+footer{background:var(--ink);color:#d9d2c4;padding:34px 20px;font-size:14px}
+footer div{max-width:1180px;margin:0 auto}
+@media(max-width:720px){.book{grid-template-columns:minmax(0,1fr);padding:20px}.book img{max-width:240px}.about{grid-template-columns:minmax(0,1fr)}nav .links a{margin:0 14px 0 0}}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="#">BACKTEST PRESS</a>
+    <div class="links"><a href="#books">Books</a><a href="#about">About</a></div>
+  </nav>
+  <div class="hero">
+    <h1>Trading ideas, tested honestly.</h1>
+    <p>Plain-English books by Owen Tate about what happens when popular trading ideas meet real prices, real costs and a good dose of luck checking. No formulas, no hype, and no promises.</p>
+    <div class="stamp">TESTED</div>
+  </div>
+</header>
+
+<main>
+  <section class="books" id="books">
+
+    <article class="book" id="it-worked-in-the-backtest">
+      <img src="covers/it-worked-in-the-backtest.jpg" alt="Cover of It Worked in the Backtest by Owen Tate" width="600" height="960">
+      <div>
+        <div class="num">BOOK 1</div>
+        <h2>It Worked in the Backtest</h2>
+        <p class="sub">Nine Months, Dozens of Trading Strategies, and Why Almost All of Them Failed</p>
+        <p>An AI assistant handed over a list of trading strategies with one word across the top: WINNERS. Every one had made money for years. On paper. Nine months later, almost all of them were dead. This is the story of what happened in between.</p>
+        <ul>
+          <li>why the more settings you try, the better a backtest looks and the less it means</li>
+          <li>how costs, the "toll booth", quietly eat short-term strategies alive</li>
+          <li>why random entries are the toughest opponent your strategy will ever face</li>
+        </ul>
+        <div class="buy">
+          <a class="amz" href="https://www.amazon.com/dp/B0HVX6S6QW">Kindle on Amazon</a>
+          <a class="all" href="https://books2read.com/u/vYrV88">Apple, Kobo &amp; more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book" id="before-you-pay-for-the-challenge">
+      <img src="covers/before-you-pay-for-the-challenge.jpg" alt="Cover of Before You Pay for the Challenge by Owen Tate" width="600" height="960">
+      <div>
+        <div class="num">BOOK 2</div>
+        <h2>Before You Pay for the Challenge</h2>
+        <p class="sub">A Small Trader Runs the Numbers on Prop Firms, Funded Accounts and the Rules That Fail Most People</p>
+        <p>Pay a fee. Make ten percent. Don't lose five percent in a day. The adverts make prop-firm challenges look easy. Nobody tells you the odds, so Owen worked them out, and sent a coin through too.</p>
+        <ul>
+          <li>why a trader with no skill passes about one time in three</li>
+          <li>the daily loss limit that ends most challenges</li>
+          <li>ten questions to answer, with numbers, before you pay for any challenge</li>
+        </ul>
+        <div class="buy">
+          <a class="soon">Kindle: coming soon</a>
+          <a class="all" href="https://books2read.com/u/pG0kP6">Apple, Kobo &amp; more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="book" id="everyone-knows-that">
+      <img src="covers/everyone-knows-that.jpg" alt="Cover of Everyone Knows That by Owen Tate" width="600" height="960">
+      <div>
+        <div class="num">BOOK 3</div>
+        <h2>Everyone Knows That</h2>
+        <p class="sub">A Small Trader Tests Twenty Market Sayings Against Seventy-Seven Years of Prices</p>
+        <p>Sell in May and go away. The trend is your friend. Buy the dip. Don't fight the Fed. Every trader has heard them. Hardly anyone has checked. Owen wrote down the exact rules before looking and tested every one.</p>
+        <ul>
+          <li>ten failed outright, and five were real for decades and have faded since</li>
+          <li>the one calendar saying that has got stronger since 2013</li>
+          <li>the likeliest reason sayings fade once everyone knows them</li>
+        </ul>
+        <div class="buy">
+          <a class="soon">Coming soon</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+  <section class="about" id="about">
+    <div>
+      <h2>About Owen Tate</h2>
+      <p>Owen Tate has traded a small account, on and off, for many years, with a day job that has nothing to do with money. In 2026 Owen spent nine months testing trading strategies with an AI assistant, which became the first book. The books that followed use the same approach: write the rules down first, test them on real prices, and report what actually happened.</p>
+    </div>
+    <div>
+      <h2>About Backtest Press</h2>
+      <p>Backtest Press publishes short, honest books for ordinary traders. Every book is ebook-first and available on Kindle, Apple Books, Kobo, Barnes &amp; Noble, Google Play and more.</p>
+      <p class="note">These books are for education and entertainment. They are not financial advice, and nothing on this site tells you to buy, sell or hold anything. Trading carries a real risk of loss.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div>&copy; 2026 Backtest Press. All rights reserved.</div></footer>
+</body>
+</html>
