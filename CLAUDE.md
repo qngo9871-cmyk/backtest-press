@@ -1,1 +1,1 @@
-Backtest Press website (Owen Tate trading books). Static HTML, GitHub Pages. Domain backtestpress.com (Cloudflare). Covers in covers/ at 600x960. Keep Q's identity off this site.
+Backtest Press website (Owen Tate trading books). Static HTML, GitHub Pages repo qngo9871-cmyk/backtest-press. Domain backtestpress.com bought on Cloudflare 2026-12-14 (Q account); DNS = 4 GitHub A records + www CNAME, DNS only (not proxied). CNAME file in repo. Covers in covers/ at 600x960. Keep Q's identity off this site. All Owen Tate / trading books use this imprint.
