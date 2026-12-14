@@ -46,6 +46,10 @@ main{max-width:1180px;margin:0 auto;padding:0 20px}
 .about h2{font-size:38px;margin-bottom:10px}
 footer{background:var(--ink);color:#d9d2c4;padding:34px 20px;font-size:14px}
 footer div{max-width:1180px;margin:0 auto}
+.trailer{margin-top:18px}
+.trailer button{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border:2px solid var(--green);background:#fff;color:var(--green);border-radius:4px;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:18px;letter-spacing:.04em;cursor:pointer;min-height:44px}
+.trailer button:hover{background:var(--green);color:#fff}
+.trailer iframe{display:block;width:100%;max-width:300px;aspect-ratio:9/16;border:0;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 @media(max-width:720px){.book{grid-template-columns:minmax(0,1fr);padding:20px}.book img{max-width:240px}.about{grid-template-columns:minmax(0,1fr)}nav .links a{margin:0 14px 0 0}}
 </style>
 </head>
@@ -65,7 +69,7 @@ footer div{max-width:1180px;margin:0 auto}
 <main>
   <section class="books" id="books">
 
-    <article class="book" id="it-worked-in-the-backtest">
+    <article class="book" id="it-worked-in-the-backtest" data-short="px9oMIpvLmg">
       <img src="covers/it-worked-in-the-backtest.jpg" alt="Cover of It Worked in the Backtest by Owen Tate" width="600" height="960">
       <div>
         <div class="num">BOOK 1</div>
@@ -85,7 +89,7 @@ footer div{max-width:1180px;margin:0 auto}
       </div>
     </article>
 
-    <article class="book" id="before-you-pay-for-the-challenge">
+    <article class="book" id="before-you-pay-for-the-challenge" data-short="U5AO3aMfR4w">
       <img src="covers/before-you-pay-for-the-challenge.jpg" alt="Cover of Before You Pay for the Challenge by Owen Tate" width="600" height="960">
       <div>
         <div class="num">BOOK 2</div>
@@ -105,7 +109,7 @@ footer div{max-width:1180px;margin:0 auto}
       </div>
     </article>
 
-    <article class="book" id="everyone-knows-that">
+    <article class="book" id="everyone-knows-that" data-short="QW-vf8G_UyA">
       <img src="covers/everyone-knows-that.jpg" alt="Cover of Everyone Knows That by Owen Tate" width="600" height="960">
       <div>
         <div class="num">BOOK 3</div>
@@ -124,7 +128,7 @@ footer div{max-width:1180px;margin:0 auto}
       </div>
     </article>
 
-    <article class="book" id="overbought-oversold-overrated">
+    <article class="book" id="overbought-oversold-overrated" data-short="WmxvbaCl8A0">
       <img src="covers/overbought-oversold-overrated.jpg" alt="Cover of Overbought, Oversold, Overrated by Owen Tate" width="600" height="960">
       <div>
         <div class="num">BOOK 4</div>
@@ -143,7 +147,7 @@ footer div{max-width:1180px;margin:0 auto}
       </div>
     </article>
 
-    <article class="book" id="do-chart-patterns-work">
+    <article class="book" id="do-chart-patterns-work" data-short="TZmtovMoBpQ">
       <img src="covers/do-chart-patterns-work.jpg" alt="Cover of Do Chart Patterns Work? by Owen Tate" width="600" height="960">
       <div>
         <div class="num">BOOK 5</div>
@@ -178,5 +182,18 @@ footer div{max-width:1180px;margin:0 auto}
 </main>
 
 <footer><div>&copy; 2026 Backtest Press. All rights reserved.</div></footer>
+<script>
+document.querySelectorAll('.book[data-short]').forEach(function(b){
+  var id=b.dataset.short, buy=b.querySelector('.buy'); if(!id||!buy) return;
+  var d=document.createElement('div'); d.className='trailer';
+  var btn=document.createElement('button'); btn.type='button'; btn.innerHTML='&#9654; Watch the trailer';
+  btn.setAttribute('aria-label','Watch the trailer for '+b.querySelector('h2').textContent);
+  btn.onclick=function(){var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1';
+    f.title='Trailer: '+b.querySelector('h2').textContent;
+    f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true; d.replaceChildren(f);};
+  d.appendChild(btn); buy.after(d);
+});
+</script>
 </body>
 </html>
